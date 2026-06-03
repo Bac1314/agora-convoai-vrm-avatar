@@ -4,6 +4,10 @@ A voice AI agent with a real-time animated 3D avatar. The AI agent runs via [Ago
 
 <img src="assets/Agora_ConvoAI_LocalAvatar.png" alt="Agora ConvoAI Local Avatar Demo" style="border-radius: 12px;" />
 
+## Demo
+
+[![Watch the demo](https://img.youtube.com/vi/GtjCfH64PBM/maxresdefault.jpg)](https://youtu.be/GtjCfH64PBM)
+
 ## How it works
 
 - The browser joins an Agora RTC channel and publishes microphone audio
@@ -25,8 +29,8 @@ A voice AI agent with a real-time animated 3D avatar. The AI agent runs via [Ago
 
 **1. Clone and install**
 ```bash
-git clone https://github.com/Bac1314/Agora_ConvoAI_LocalAvatars.git
-cd Agora_ConvoAI_LocalAvatars
+git clone https://github.com/Bac1314/agora-convoai-vrm-avatar.git
+cd agora-convoai-vrm-avatar
 npm install --legacy-peer-deps
 ```
 
